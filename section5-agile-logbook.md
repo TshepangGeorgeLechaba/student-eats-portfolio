@@ -41,9 +41,24 @@ Below are representative excerpts from our team's Agile Logbook documenting dail
 
 ### Reflecting on Retrospectives and Continuous Improvement
 
-Maintaining an Agile Logbook provided our development team with an accurate audit trail of team progress, individual contributions, and technical problem-solving. While task boards showed *what* was being built, the logbook captured *how* our process evolved over time.
-
-#### Key Takeaways & Impact on Execution:
-1. **Promoting Team Accountability:** Logging daily stand-ups ensured that technical blockers—such as CORS errors or database schema mismatches—were flagged and addressed immediately rather than stalling progress for days.
-2. **Actionable Retrospectives:** Sprint retrospectives created a structured space for open feedback. Discussing workflow friction enabled us to improve our API contracts and streamline code reviews.
-3. **Evolution of Learning:** As a developer, keeping this logbook demonstrated the value of reflective practice. Documenting technical roadblocks and their solutions built a valuable knowledge base that accelerated troubleshooting in later sprints.
+#### ⭐ Situation
+ 
+During development we hit technical blockers, including CORS errors between the React frontend (port 5173) and the Express backend (port 5000). In Sprints 6 and 8, unclear API parameters also slowed integration. Without a record, these problems could have been repeated or forgotten.
+ 
+#### 🎯 Task
+ 
+We needed a reliable way to record daily progress, flag blockers, and use retrospectives to improve how we worked.
+ 
+#### 🛠️ Action
+ 
+- Kept a logbook of daily stand-ups and retrospectives.
+- Logged the CORS blocker on 12 October 2026 and resolved it with the `cors()` middleware and standard `.env` files.
+- Noted in the 19 October retrospective that frontend designs were ahead of schedule but unclear API query parameters caused delays.
+- Set an action item to agree on API routes and payload contracts before frontend integration starts.
+ 
+#### ✅ Result
+ 
+Blockers were raised and fixed quickly instead of stalling progress for days, and our API integration improved. The logbook also became a knowledge base that sped up troubleshooting in later sprints.
+ 
+**Key lesson:** Reflective practice turns mistakes into process improvements.
+ 
