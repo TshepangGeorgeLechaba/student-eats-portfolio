@@ -66,9 +66,24 @@
 
 ### Reflecting on End-User Perspective and Feature Prioritization
 
-Focusing on user stories completely changed how our team worked together. At first, we were jumping straight into database tables and writing Express endpoints. Framing features around user needs kept us focused on what actually mattered to CPUT students sitting in residence.
-
-#### What I Personally Learned:
-1. **Building for Real Constraints:** Writing user stories forced us to think about safety and convenience early on. Requiring `@mycput.ac.za` email addresses meant buyers and sellers knew they were dealing with real campus peers.
-2. **Clear Task Distribution:** Breaking big user stories into specific developer, designer, and testing tasks prevented us from stepping on each other's toes. Lisakhanya could focus on UI design while Junior set up test cases and the backend team worked on API integration.
-3. **Growth as a Developer:** Defining acceptance criteria before writing code made QA testing straightforward. We didn't consider a story "done" until it satisfied the exact criteria our Product Owner (Bradley) signed off on.
+#### ⭐ Situation
+ 
+Early in the project, we jumped straight into database tables and Express endpoints without clearly considering what CPUT students sitting in residence actually needed.
+ 
+#### 🎯 Task
+ 
+I needed to help the team shift to a user-first approach by writing user stories with acceptance criteria and splitting them into tasks for each role.
+ 
+#### 🛠️ Action
+ 
+- Wrote user stories in the *As a… I want… So that…* format for registration, marketplace filtering, and cart checkout.
+- Added acceptance criteria to each story, such as validating `@mycput.ac.za` emails, hashing passwords, and filtering meals by residence.
+- Split each story into tasks for the designer, developers, and tester.
+- Divided the work by role: Lisakhanya wireframed the screens, Luthando and I built the API endpoints, and Junior wrote the test cases.
+ 
+#### ✅ Result
+ 
+The team stopped overlapping on work, and QA became simpler because every story had clear criteria. Bradley could sign off against those criteria. Requiring university emails also built trust between buyers and vendors.
+ 
+**Key lesson:** Defining "done" before writing code saves time later.
+ 
