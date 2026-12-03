@@ -61,10 +61,25 @@ Below is the complete task breakdown and Trello evidence from our actual develop
 ## 2. Structured Reflection
 
 ### Reflecting on Daily Execution and Problem-Solving
+#### ⭐ Situation
+ 
+Features like "User Registration" and "Login" felt too large to start. Without a clear daily plan, we risked uneven progress and a rush at the end.
+ 
+#### 🎯 Task
+ 
+For Sprints 4 and 5, we needed to turn each goal into small daily tasks that the whole team could track and finish within the sprint.
+ 
+#### 🛠️ Action
+ 
+- Broke each sprint into a 4-day Trello checklist.
+- Covered the frontend fields and flow on Days 1–2.
+- Covered the database connection and extras like Forgot Password and error messages on Day 3.
+- Reserved Day 4 for testing and bug fixing.
+- Made sure everyone could see who was working on what.
+ 
+#### ✅ Result
+ 
+Both sprints reached 100% completion. Testing in Sprint 5 caught missing error feedback when a user entered the wrong password, and we fixed it before moving on.
+ 
+**Key lesson:** Steady pacing and a dedicated testing day reduce last-minute stress, and small checkboxes remove the "what do I do next?" problem.
 
-Breaking our work down into a 4-day checklist for each sprint was a game-changer for our team. When we first looked at "User Registration" or "Login", those sounded like huge technical mountains. Splitting them into bite-sized daily tasks gave us a realistic roadmap and made tracking our daily progress effortless.
-
-#### Key Takeaways & Human Lessons:
-1. **Staying Accountable Every Day:** Seeing green progress bars reach 100% at the end of each sprint kept us motivated. We always knew who was working on what—for instance, while the frontend UI fields were being laid out on Days 1 and 2, backend database scripts were being prepped for Days 3 and 4.
-2. **Planning for Testing and Bug Fixing:** Dedicating Day 4 specifically to testing and bug fixes saved us from last-minute stress. During Sprint 5, for example, testing helped us catch missing error feedback messages when a user typed the wrong password, allowing us to fix it before moving on.
-3. **What I Learned as a Developer:** I realized that software development isn't just about writing code all at once; it's about steady pacing. Having clear, small check-boxes meant we spent less time wondering "what should I do next?" and more time actually getting things done.
