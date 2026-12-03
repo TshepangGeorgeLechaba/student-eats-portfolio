@@ -98,10 +98,16 @@ Work is strictly considered **"Done"** when:
 
 ### Reflecting on Team Alignment and Operational Rules
 
-At the start of *Student Eats*, our five-person team had to build a marketplace for CPUT students and vendors while balancing academic workload, uneven technical skills, and limited time, all without shared rules for roles, communication, or what "finished" meant. As Agile Lead, I needed to help the team co-create a charter that defined our purpose, roles, communication channels, and Definition of Done so we could work with less friction from day one.
+#### Situation
+At the start of *Student Eats*, our five-person team had to build a marketplace for CPUT students and vendors while balancing academic workload, uneven technical skills, and limited time, all without shared rules for roles, communication, or what "finished" meant.
 
+#### Task
+As Agile Lead, I needed to help the team co-create a charter that defined our purpose, roles, communication channels, and Definition of Done so we could work with less friction from day one.
+
+#### Action
 To put this in place, we assigned clear roles across Agile Lead, Product Owner, Designer, Developer, and Tester/Presenter, chose WhatsApp for quick check-ins, Teams for meetings, and Outlook for formal updates with a one-to-two-hour response expectation, and wrote a five-point Definition of Done covering implementation, design, testing, documentation, and Product Owner approval. We also listed our risks and constraints honestly, including workload and skill gaps, and agreed that unresolved issues would escalate to me as Agile Lead.
 
+#### Result
 Because of that structure, miscommunication dropped and task handoffs between design, frontend, and backend stayed smooth. Nothing was marked complete until it had been tested and signed off by Bradley, and acknowledging our limits early kept our sprint scope realistic.
 
 **Key lesson:** A social contract only works when the team agrees to it and actually follows it.
@@ -174,10 +180,16 @@ Because of that structure, miscommunication dropped and task handoffs between de
 
 ### Reflecting on End-User Perspective and Feature Prioritization
 
-Early in the project, we jumped straight into database tables and Express endpoints without clearly considering what CPUT students sitting in residence actually needed. I needed to help the team shift to a user-first approach by writing user stories with clear acceptance criteria and splitting them into tasks for each role.
+#### Situation
+Early in the project, we jumped straight into database tables and Express endpoints without clearly considering what CPUT students sitting in residence actually needed.
 
+#### Task
+I needed to help the team shift to a user-first approach by writing user stories with clear acceptance criteria and splitting them into tasks for each role.
+
+#### Action
 To do this, we wrote user stories in the *As a… I want… So that…* format covering registration, marketplace filtering, and cart checkout, and attached specific acceptance criteria such as validating `@mycput.ac.za` emails, hashing passwords, and filtering meals by residence. From there, we broke each story down by role so Lisakhanya wireframed the screens, Luthando and I built the API endpoints, and Junior wrote the test cases.
 
+#### Result
 As a result, the team stopped overlapping on work, and QA became much simpler because every story had clear criteria that Bradley could verify before signing off. Requiring university email addresses also built immediate trust between buyers and vendors on the platform.
 
 **Key lesson:** Defining "done" before writing code saves time later.
@@ -216,10 +228,16 @@ We organized our Product Backlog on Trello using the MoSCoW method (Must have, S
 
 ### Reflecting on Backlog Completion and Delivering the MVP
 
-*Student Eats* had many possible features and a fixed deadline, and trying to build everything at once risked leaving us without a working product. The team needed to organize and prioritize the full backlog so that we delivered a working MVP first and used any remaining time on secondary features.
+#### Situation
+*Student Eats* had many possible features and a fixed deadline, and trying to build everything at once risked leaving us without a working product.
 
+#### Task
+The team needed to organize and prioritize the full backlog so that we delivered a working MVP first and used any remaining time on secondary features.
+
+#### Action
 To manage this, we built the backlog on Trello using the MoSCoW method, setting registration, cart and checkout, and the vendor dashboard as our **Must Haves**, the marketplace filter and order status tracking as **Should Haves**, and final testing and documentation as **Could Haves**. We also added technical chores, such as fixing CORS errors and setting up database tables, to the same backlog so backend work stayed visible alongside user-facing features.
 
+#### Result
 As a result, all six backlog items (PB-01 to PB-06) reached "Completed," and finishing our core features early left enough time for order tracking and documentation.
 
 **Key lesson:** A backlog is a tool for accountability and realistic choices, and visible technical tasks help keep the backend healthy.
@@ -288,10 +306,16 @@ Below is the complete task breakdown and Trello evidence from our actual develop
 
 ### Reflecting on Daily Execution and Problem-Solving
 
-Features like "User Registration" and "Login" initially felt too large to start, and without a clear daily plan, we risked uneven progress and a rush at the end of the cycle. For Sprints 4 and 5, we needed to turn each goal into small daily tasks that the whole team could track and finish within the sprint.
+#### Situation
+Features like "User Registration" and "Login" initially felt too large to start, and without a clear daily plan, we risked uneven progress and a rush at the end of the cycle.
 
+#### Task
+For Sprints 4 and 5, we needed to turn each goal into small daily tasks that the whole team could track and finish within the sprint.
+
+#### Action
 To stay on pace, we broke each sprint into a four-day Trello checklist where everyone could see who was working on what. We covered the frontend fields and user flow on Days 1 and 2, handled the database connection alongside extras like Forgot Password and error messages on Day 3, and reserved Day 4 strictly for testing and bug fixing.
 
+#### Result
 Both sprints reached 100% completion, and reserving that final day for testing in Sprint 5 caught missing error feedback when a user entered the wrong password, allowing us to fix it before moving on.
 
 **Key lesson:** Steady pacing and a dedicated testing day reduce last-minute stress, and small checkboxes remove the "what do I do next?" problem.
@@ -339,10 +363,16 @@ Below are representative excerpts from our team's Agile Logbook documenting dail
 
 ### Reflecting on Retrospectives and Continuous Improvement
 
-During development we hit technical blockers, including CORS errors between the React frontend on port 5173 and the Express backend on port 5000, and in Sprints 6 and 8 unclear API parameters slowed down integration. Without a written record, those problems could easily have been repeated or forgotten across sprints. We needed a reliable way to record daily progress, flag blockers early, and use retrospectives to improve how we worked.
+#### Situation
+During development we hit technical blockers, including CORS errors between the React frontend on port 5173 and the Express backend on port 5000, and in Sprints 6 and 8 unclear API parameters slowed down integration. Without a written record, those problems could easily have been repeated or forgotten across sprints.
 
+#### Task
+We needed a reliable way to record daily progress, flag blockers early, and use retrospectives to improve how we worked.
+
+#### Action
 To stay on top of this, we kept a logbook of our daily stand-ups and retrospectives. On 12 October 2026, we logged the CORS blocker and resolved it using the `cors()` middleware alongside standard `.env` files, and in our 19 October retrospective we noted that while frontend designs were ahead of schedule, unclear API query parameters caused integration delays. From that review, we set an action item to agree on API routes and payload contracts before starting frontend integration.
 
+#### Result
 Because we tracked these sessions consistently, blockers were raised and fixed quickly instead of stalling progress for days, and our frontend-to-backend integration ran much more smoothly. The logbook also doubled as a troubleshooting reference that sped up debugging in later sprints.
 
 **Key lesson:** Reflective practice turns mistakes into process improvements.
