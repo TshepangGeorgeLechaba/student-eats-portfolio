@@ -64,10 +64,25 @@ Work is strictly considered **"Done"** when:
 ## 2. Structured Reflection
 
 ### Reflecting on Team Alignment and Operational Rules
-
-Co-creating our Agile Team Charter provided a strong foundation for how our team operated during the development of *Student Eats*. Defining explicit roles upfront—such as establishing Trello/Agile leadership and Product Owner oversight—ensured every team member understood their responsibilities from day one.
-
-#### What I Personally Learned:
-1. **Establishing Clear Communication Protocols:** Setting WhatsApp for fast check-ins and Teams for sprint reviews eliminated miscommunication. The 1–2 hour response expectation kept task handoffs between design, frontend development, and backend API routes moving smoothly.
-2. **Value of a Strict Definition of Done (DoD):** Having a formal 5-point DoD prevented us from marking tasks as complete prematurely. A feature wasn't just "done" when the code was written; it required testing by Junior and final sign-off from Bradley.
-3. **Managing Project Risks and Constraints:** Formulating our charter made us honest about our academic workload constraints early on. By acknowledging skill gaps and time limits during planning, we kept our sprint scope realistic and manageable.
+#### ⭐ Situation
+ 
+At the start of *Student Eats*, our five-person team had to build a marketplace for CPUT students and vendors while balancing academic workload, uneven technical skills, and limited time. We had no shared rules for roles, communication, or what "finished" meant.
+ 
+#### 🎯 Task
+ 
+As Agile Lead, I needed to help the team co-create a charter that defined our purpose, roles, communication channels, and Definition of Done, so we could work with less friction from day one.
+ 
+#### 🛠️ Action
+ 
+- Assigned clear roles: Agile Lead, Product Owner, Designer, Developer, and Tester/Presenter.
+- Chose WhatsApp for quick check-ins, Teams for meetings, and Outlook for formal updates, with a 1–2 hour response expectation.
+- Wrote a 5-point Definition of Done: implementation, design, testing, documentation, and Product Owner approval.
+- Listed our risks and constraints honestly, including workload and skill gaps.
+- Agreed that unresolved issues would be escalated to me as Agile Lead.
+ 
+#### ✅ Result
+ 
+Miscommunication dropped and task handoffs between design, frontend, and backend stayed smooth. Nothing was marked complete until it had been tested and signed off by Bradley, and acknowledging our limits early kept our sprint scope realistic.
+ 
+**Key lesson:** A social contract only works when the team agrees to it and actually follows it.
+ 
