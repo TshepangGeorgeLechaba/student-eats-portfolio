@@ -32,9 +32,24 @@ We organized our Product Backlog on Trello using the MoSCoW method (Must have, S
 
 ### Reflecting on Backlog Completion and Delivering the MVP
 
-Seeing every item on our *Student Eats* product backlog reach "Completed" status was a major milestone for our team. Managing this backlog was all about making realistic choices—focusing on our core MVP first and making sure every single task was thoroughly implemented and tested before final submission.
-
-#### What I Personally Learned:
-1. **Building an MVP First:** Grouping items into "Must Haves" vs. "Could Haves" saved our project. It forced us to finish core features like registration, marketplace browsing, and cart checkout early, which gave us enough time to finish secondary items like order status tracking and system documentation.
-2. **Tracking Technical Tasks:** Putting technical chores—like fixing CORS errors and setting up database tables—directly on the backlog alongside user features ensured we maintained backend health throughout development.
-3. **Growth as a Developer:** I learned that a backlog is a roadmap for team accountability. Seeing the entire backlog reach 100% completion gives us total confidence that our web app meets every user story and project requirement we set out to build.
+#### ⭐ Situation
+ 
+*Student Eats* had many possible features and a fixed deadline, and trying to build everything at once risked leaving us without a working product.
+ 
+#### 🎯 Task
+ 
+The team needed to organise and prioritise the full backlog so that we delivered a working MVP first and used any remaining time on secondary features.
+ 
+#### 🛠️ Action
+ 
+- Built the backlog on Trello using the MoSCoW method.
+- Set **Must Haves** as registration, cart and checkout, and the vendor dashboard.
+- Set **Should Haves** as the marketplace filter and order status tracking.
+- Set **Could Haves** as final testing and documentation.
+- Added technical chores, such as fixing CORS errors and setting up database tables, to the same backlog so backend work stayed visible.
+ 
+#### ✅ Result
+ 
+All six backlog items (PB-01 to PB-06) reached "Completed." Core features were done early, which left time for order tracking and documentation.
+ 
+**Key lesson:** A backlog is a tool for accountability and realistic choices, and visible technical tasks help keep the backend healthy.
